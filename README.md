@@ -127,3 +127,9 @@ The APOYO application should now be accessible on your local computer.
 ## Project Successfully Started!
 
 You have now successfully downloaded and started
+
+#All Images 
+<img width="1920" height="1080" alt="Screenshot From 2026-11-25 18-04-26" src="https://github.com/user-attachments/assets/12de5188-5227-4716-bf4c-133ac9ce50c3" />
+
+
+
