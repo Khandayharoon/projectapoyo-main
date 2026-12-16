@@ -11,6 +11,7 @@ Make sure you have installed the following software:
 - [Node.js](https://nodejs.org/) (LTS version)
 - [Git](https://git-scm.com/downloads)
 - Command Prompt (CMD) or PowerShell
+- Monogo DB
 
 ---
 
